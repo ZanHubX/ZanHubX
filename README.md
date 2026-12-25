@@ -1,11 +1,13 @@
- <div align="center">
+```markdown
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20FUTURE%20AI%20ENGINEER&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20ENTREPRENEURSHIP%20STUDENT%20%7C%20TECH%20ENTREPRENEUR&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
 
-### Turning ideas into digital products. 🚀
+### Building technology. Creating opportunities. 🚀
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kzt-labs.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-ZanHubX-181717?style=for-the-badge&logo=github)](https://github.com/ZanHubX)
+[![Portfolio](https://img.shields.io/badge/Personal%20Portfolio-KZT%20Labs-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kzt-labs.vercel.app/)
+[![Company](https://img.shields.io/badge/Company-DevOrbit%20TechSolutions-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.devorbittechsolutions.tech/)
+[![GitHub](https://img.shields.io/badge/GitHub-ZanHubX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZanHubX)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ZanHubX&style=for-the-badge&color=164E63&label=PROFILE+VIEWS)
 
@@ -15,18 +17,29 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Kaung Zan Thaw (Eric Wang)**, a Software Developer passionate about technology, product development, and solving real-world problems through software.
+Hello! I'm **Kaung Zan Thaw (Eric Wang)** — a Software Developer, Entrepreneurship student, and aspiring Tech Entrepreneur.
 
-I enjoy turning ideas into practical digital products, building modern web applications, exploring emerging technologies, and continuously improving my engineering skills.
+I'm passionate about combining technology, business, and innovation to turn ideas into practical digital products. I enjoy building web applications, exploring emerging technologies, and developing solutions that address real-world problems.
 
-Currently growing at the intersection of **Software Engineering, Web Development, and Artificial Intelligence.**
+Currently growing at the intersection of **Software Engineering, Entrepreneurship, and Artificial Intelligence.**
 
+- 🎓 Studying **Entrepreneurship at Bangkok University (BU)**.
 - 💻 Building modern, responsive, and user-focused web applications.
-- 🌱 Expanding my knowledge of Software Engineering and AI Development.
-- 🔭 Working on personal products, freelance projects, and SaaS ideas.
-- 🧠 Exploring system architecture, backend engineering, and AI-powered applications.
+- 🏢 Co-Founder & Lead Backend Developer at [DevOrbit TechSolutions](https://www.devorbittechsolutions.tech/).
+- 🚀 Exploring technology startups, SaaS products, and digital business models.
+- 🧠 Learning about system architecture, backend engineering, and AI-powered applications.
+- 🌱 Developing my skills in Software Engineering and Artificial Intelligence.
 - 🤝 Open to collaborating with developers, founders, and creative problem-solvers.
-- 📫 Portfolio: [kzt-labs.vercel.app](https://kzt-labs.vercel.app/)
+
+---
+
+## 🎓 Education
+
+**Bangkok University (BU)**
+
+- Major: Entrepreneurship
+- Focus: Business Development, Innovation, and Technology Entrepreneurship
+- Status: Currently Studying
 
 ---
 
@@ -66,7 +79,7 @@ Currently growing at the intersection of **Software Engineering, Web Development
   <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </p>
 
-<sub>Exploring Python and AI development as part of my Software Engineering journey.</sub>
+<sub>Exploring Python, AI development, and intelligent software solutions.</sub>
 
 ---
 
@@ -93,29 +106,39 @@ Currently growing at the intersection of **Software Engineering, Web Development
 | Software Engineering | Building & Improving |
 | Backend Development | APIs & System Architecture |
 | AI Engineering | Exploring & Learning |
-| Product Development | SaaS & Digital Products |
+| Entrepreneurship | Business Strategy & Innovation |
+| Tech Entrepreneurship | Building Technology-Driven Products |
+| Product Development | SaaS & Digital Solutions |
+
+---
+
+## 🌐 My Digital Presence
+
+| Platform | Description | Link |
+|---|---|---|
+| 🏢 DevOrbit TechSolutions | Official Company Website | [Visit Website](https://www.devorbittechsolutions.tech/) |
+| 💻 KZT Labs | Personal Portfolio | [Visit Portfolio](https://kzt-labs.vercel.app/) |
+| 🐙 GitHub | Projects & Open Source | [View GitHub](https://github.com/ZanHubX) |
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in meeting people who enjoy building things, sharing ideas, and learning new technologies.
+I'm always interested in connecting with developers, entrepreneurs, founders, and people who enjoy building meaningful digital products.
 
-<p>
-  🌐 **Portfolio:** <a href="https://kzt-labs.vercel.app/">kzt-labs.vercel.app</a>
-</p>
-<p>
-  💻 **GitHub:** <a href="https://github.com/ZanHubX">github.com/ZanHubX</a>
-</p>
+- 🏢 **Company:** [DevOrbit TechSolutions](https://www.devorbittechsolutions.tech/)
+- 🌐 **Personal Portfolio:** [KZT Labs](https://kzt-labs.vercel.app/)
+- 💻 **GitHub:** [ZanHubX](https://github.com/ZanHubX)
 
 ---
 
 <div align="center">
 
-### "Build with curiosity. Learn with purpose. Create with impact."
+### "Think like an entrepreneur. Build like an engineer. Innovate for the future."
 
 Thanks for visiting my profile! ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" />
 
 </div>
+```
