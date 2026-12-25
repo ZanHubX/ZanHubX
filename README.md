@@ -1,44 +1,121 @@
-## Hello,I'm Kaung Zan Thaw!
-I'm a Software Developer with a passion for Latest Technologies. 🚀
+ <div align="center">
 
-[![](https://visitcount.itsvg.in/api?id=hosh1dEcho&label=Profile%20Views&color=9&icon=1&pretty=false)](https://visitcount.itsvg.in)
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20FUTURE%20AI%20ENGINEER&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
 
-.🌱 I’m expanding my React.js skills to become a Frontend Specialist, focusing on responsive and user-friendly web applications.
+### Turning ideas into digital products. 🚀
 
-.🔭 I’m currently working on freelance projects, focusing on improving my React.js skills.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kzt-labs.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-ZanHubX-181717?style=for-the-badge&logo=github)](https://github.com/ZanHubX)
 
-.👯 I’m looking to collaborate with web developers.
+![Profile Views](https://komarev.com/ghpvc/?username=ZanHubX&style=for-the-badge&color=164E63&label=PROFILE+VIEWS)
 
-.🤔 I’m looking for the job.
-
-.📫 How to reach me https://kaungzanthaww.vercel.app/
+</div>
 
 ---
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 
+## 👨‍💻 About Me
 
+Hello! I'm **Kaung Zan Thaw (Eric Wang)**, a Software Developer passionate about technology, product development, and solving real-world problems through software.
 
+I enjoy turning ideas into practical digital products, building modern web applications, exploring emerging technologies, and continuously improving my engineering skills.
 
+Currently growing at the intersection of **Software Engineering, Web Development, and Artificial Intelligence.**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 💻 Building modern, responsive, and user-focused web applications.
+- 🌱 Expanding my knowledge of Software Engineering and AI Development.
+- 🔭 Working on personal products, freelance projects, and SaaS ideas.
+- 🧠 Exploring system architecture, backend engineering, and AI-powered applications.
+- 🤝 Open to collaborating with developers, founders, and creative problem-solvers.
+- 📫 Portfolio: [kzt-labs.vercel.app](https://kzt-labs.vercel.app/)
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ⚡ Tech Stack
 
+<p align="center">
+  <i>Technologies I use to build, design, and ship digital products.</i>
+</p>
 
-<!--
-**hosh1dEcho/hosh1dEcho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Languages
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,php&theme=dark" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,html,css,tailwind,bootstrap&theme=dark" />
+</p>
+
+### ⚙️ Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,postgres,mysql,mongodb,firebase&theme=dark" />
+</p>
+
+### 🧰 Tools & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion,vercel,framer&theme=dark" />
+</p>
+
+### 🧪 Currently Exploring
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
+
+<sub>Exploring Python and AI development as part of my Software Engineering journey.</sub>
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZanHubX&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZanHubX&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=ZanHubX&theme=transparent&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+| Area | Focus |
+|---|---|
+| Software Engineering | Building & Improving |
+| Backend Development | APIs & System Architecture |
+| AI Engineering | Exploring & Learning |
+| Product Development | SaaS & Digital Products |
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in meeting people who enjoy building things, sharing ideas, and learning new technologies.
+
+<p>
+  🌐 **Portfolio:** <a href="https://kzt-labs.vercel.app/">kzt-labs.vercel.app</a>
+</p>
+<p>
+  💻 **GitHub:** <a href="https://github.com/ZanHubX">github.com/ZanHubX</a>
+</p>
+
+---
+
+<div align="center">
+
+### "Build with curiosity. Learn with purpose. Create with impact."
+
+Thanks for visiting my profile! ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" />
+
+</div>
