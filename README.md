@@ -1,4 +1,4 @@
-```markdown
+
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080F1F,50:123B59,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%7C%20ENTREPRENEURSHIP%20STUDENT%20%7C%20TECH%20ENTREPRENEUR&descSize=13&descColor=BAE6FD&descAlignY=65&animation=fadeIn" />
 </p>
@@ -175,4 +175,4 @@ I'm always interested in connecting with developers, entrepreneurs, founders, an
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1F,100:2563EB&height=110&section=footer" />
 </p>
-```
+
