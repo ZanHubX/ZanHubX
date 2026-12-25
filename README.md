@@ -1,154 +1,178 @@
- <div align="center">
+```markdown
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080F1F,50:123B59,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%7C%20ENTREPRENEURSHIP%20STUDENT%20%7C%20TECH%20ENTREPRENEUR&descSize=13&descColor=BAE6FD&descAlignY=65&animation=fadeIn" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080F1F,50:123B59,100:2563EB&text=KAUNG%20ZAN%20THAW&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%20%7C%20%20TECH%20ENTREPRENEUR&descSize=16&descColor=BAE6FD&descAlignY=65&animation=fadeIn" />
+<h3 align="center">
+  Building technology. Creating possibilities. 🚀
+</h3>
 
-### Building technology. Creating possibilities. 🚀
+<p align="center">
+  <a href="https://kzt-labs.vercel.app/">
+    <img src="https://img.shields.io/badge/KZT%20Labs-Personal%20Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.devorbittechsolutions.tech/">
+    <img src="https://img.shields.io/badge/DevOrbit-Company%20Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/ZanHubX">
+    <img src="https://img.shields.io/badge/GitHub-ZanHubX-18181B?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-[![Personal Portfolio](https://img.shields.io/badge/KZT%20Labs-Personal%20Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kzt-labs.vercel.app/)
-[![Company Website](https://img.shields.io/badge/DevOrbit-TechSolutions-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.devorbittechsolutions.tech/)
-[![GitHub](https://img.shields.io/badge/GitHub-ZanHubX-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZanHubX)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ZanHubX&style=flat-square&color=0891B2&label=PROFILE+VIEWS" />
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ZanHubX&style=flat-square&color=0891B2&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/ZanHubX?style=flat-square&color=2563EB&label=FOLLOWERS" />
+</p>
 
 ---
 
-## `01` — About Me
+## 01 — About Me
 
 Hey! I'm **Kaung Zan Thaw (Eric Wang)** — a Software Developer, Entrepreneurship student, and aspiring Tech Entrepreneur.
 
-I'm interested in the intersection of **technology, business, and innovation**. I enjoy transforming ideas into digital products, developing web applications, and exploring how technology can solve real-world problems.
+I'm passionate about combining **technology, business, and innovation** to turn ideas into meaningful digital products.
 
-My goal is to combine software engineering skills with entrepreneurial thinking to build meaningful technology-driven businesses.
+I enjoy developing web applications, exploring emerging technologies, and building solutions that address real-world problems.
 
-- 🎓 **Education:** Entrepreneurship at Bangkok University (BU).
-- 💻 **Development:** Building modern web applications and digital products.
-- 🏢 **Business:** Co-Founder & Lead Backend Developer at [DevOrbit TechSolutions](https://www.devorbittechsolutions.tech/).
-- 🚀 **Interests:** SaaS, Startups, Product Development, and Technology Innovation.
-- 🧠 **Exploring:** Artificial Intelligence, Python, and AI-powered applications.
-- 🤝 **Open to:** Collaboration, networking, and exciting opportunities.
+My goal is to combine software engineering with entrepreneurial thinking to create and grow technology-driven businesses.
+
+- 🎓 Studying **Entrepreneurship at Bangkok University (BU)**.
+- 💻 Building modern web applications and digital products.
+- 🏢 Co-Founder & Lead Backend Developer at **[DevOrbit TechSolutions](https://www.devorbittechsolutions.tech/)**.
+- 🚀 Interested in SaaS, startups, and product development.
+- 🧠 Exploring system architecture, backend engineering, and AI-powered applications.
+- 🌱 Expanding my knowledge of Software Engineering and Artificial Intelligence.
+- 🤝 Open to collaboration, networking, and exciting opportunities.
 
 ---
 
-## `02` — Tech Stack
+## 02 — Tech Stack
 
 <p align="center">
-  <sub>My development toolkit and technologies I'm exploring.</sub>
+  <sub>Technologies I use to build, design, and ship digital products.</sub>
 </p>
 
-### ◈ Programming Languages
+### 💻 Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,php&theme=dark" />
 </p>
 
-### ◈ Frontend Engineering
+### 🎨 Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,html,css,tailwind,bootstrap&theme=dark" />
 </p>
 
-### ◈ Backend & Database
+### ⚙️ Backend & Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=laravel,postgres,mysql,mongodb,firebase&theme=dark" />
 </p>
 
-### ◈ Tools & Platforms
+### 🧰 Tools & Workflow
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion,vercel,framer&theme=dark" />
 </p>
 
-### ◈ Currently Exploring
+### 🧪 Currently Exploring
 
 <p>
   <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </p>
 
-<sub>Expanding my knowledge of Python, AI development, and intelligent software systems.</sub>
+<sub>Exploring Python, AI development, and intelligent software systems.</sub>
 
 ---
 
-## `03` — Education & Entrepreneurship
+## 03 — Education & Entrepreneurship
 
-<table>
-  <tr>
-    <td width="65">
-      🎓
-    </td>
-    <td>
-      **Bangkok University (BU)**
+### 🎓 Bangkok University (BU)
 
-      Entrepreneurship Major
+**Major:** Entrepreneurship
 
-      <sub>Currently studying · Business, Innovation & Entrepreneurship</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      🏢
-    </td>
-    <td>
-      **DevOrbit TechSolutions**
+Currently studying, with an interest in business development, innovation, and technology entrepreneurship.
 
-      Co-Founder & Lead Backend Developer
+### 🏢 DevOrbit TechSolutions
 
-      <sub>Building technology-driven products and software solutions.</sub>
+**Role:** Co-Founder & Lead Backend Developer
 
-      <a href="https://www.devorbittechsolutions.tech/">Official Company Website ↗</a>
-    </td>
-  </tr>
-</table>
+Building technology-driven products and software solutions.
+
+🌐 **Official Company Website:** [devorbittechsolutions.tech](https://www.devorbittechsolutions.tech/)
 
 ---
 
-## `04` — GitHub Analytics
+## 04 — GitHub Overview
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/github/followers/ZanHubX?style=for-the-badge&logo=github&label=Followers&color=2563EB" />
+  <img src="https://img.shields.io/github/stars/ZanHubX?style=for-the-badge&logo=github&label=Repository%20Stars&color=0891B2" />
+</p>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=ZanHubX&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZanHubX&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=ZanHubX&theme=transparent&hide_border=true" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/ZanHubX?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## `05` — Current Focus
+## 05 — Current Focus
 
-| Domain | Direction |
-|:--|:--|
+| Area | Direction |
+|:---|:---|
 | Software Engineering | Building reliable software |
-| Backend Engineering | API design & system architecture |
-| AI Engineering | Exploring Python & AI applications |
-| Entrepreneurship | Business strategy & innovation |
-| Tech Startups | Building technology-driven ventures |
-| Product Development | SaaS & digital products |
+| Backend Development | APIs & System Architecture |
+| AI Engineering | Python & AI Applications |
+| Entrepreneurship | Business Strategy & Innovation |
+| Tech Startups | Technology-driven Ventures |
+| Product Development | SaaS & Digital Products |
 
 ---
 
-## `06` — Featured Platforms
+## 06 — My Digital Presence
 
-<div align="center">
+**🏢 DevOrbit TechSolutions**
 
-<a href="https://www.devorbittechsolutions.tech/">
-  <img src="https://img.shields.io/badge/DevOrbit%20TechSolutions-Official%20Company%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+Official company website and technology business.
 
-<a href="https://kzt-labs.vercel.app/">
-  <img src="https://img.shields.io/badge/KZT%20Labs-Personal%20Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+[Visit DevOrbit ↗](https://www.devorbittechsolutions.tech/)
 
-<a href="https://github.com/ZanHubX">
-  <img src="https://img.shields.io/badge/ZanHubX-GitHub%20Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**💻 KZT Labs**
 
-</div
+My personal portfolio and development space.
+
+[Visit KZT Labs ↗](https://kzt-labs.vercel.app/)
+
+**🐙 GitHub — ZanHubX**
+
+Explore my code, repositories, and projects.
+
+[Explore GitHub ↗](https://github.com/ZanHubX)
+
+---
+
+## 07 — Let's Connect
+
+I'm always interested in connecting with developers, entrepreneurs, founders, and people who enjoy building meaningful digital products.
+
+- 🌐 **Personal Portfolio:** [KZT Labs](https://kzt-labs.vercel.app/)
+- 🏢 **Company Website:** [DevOrbit TechSolutions](https://www.devorbittechsolutions.tech/)
+- 💻 **GitHub:** [ZanHubX](https://github.com/ZanHubX)
+
+---
+
+<p align="center">
+  <strong>THINK. BUILD. INNOVATE.</strong>
+  <br/><br/>
+  <i>"Think like an entrepreneur. Build like an engineer. Innovate for the future."</i>
+  <br/><br/>
+  Thanks for visiting my profile! ⭐
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1F,100:2563EB&height=110&section=footer" />
+</p>
+```
